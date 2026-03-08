@@ -6,10 +6,11 @@ Detailed installation instructions for different environments.
 
 ### Option 1: Laragon (Windows)
 
-1. Download [Laragon](https://laragon.org/download/)
+1. Download [Laragon](https://laragon.org/download)
 2. Create new project:
    ```bash
-   laragon new app2u-api
+laragon new app2u-api
+   ```
 3. Configure PHP 8.3 and MySQL 8.0
 4. Follow the quick installation steps
 

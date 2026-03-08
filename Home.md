@@ -35,6 +35,7 @@ timeline
     Phase 3 : Authentication
     Phase 4 : RBAC
     Phase 5 : i18n Admin CRUD
+```
 
 📞 Support
 Issues: [GitHub Issues](https://github.com/programmeria-id/app2u-laravel/issues)
