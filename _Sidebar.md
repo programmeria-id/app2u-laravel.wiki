@@ -20,6 +20,7 @@
 - [Database i18n](05-Features/01-i18n-Database)
 - [RBAC](05-Features/02-RBAC)
 - [Settings](05-Features/03-Settings)
+- [SEO](06-SEO)
 
 ## 🤝 Contributing
 - [Contributing Guide](06-Contributing)
